@@ -13,6 +13,8 @@ Each example reads a list of jobs from a JSON file (`prompts.json`, `music-video
 | [`gpt-image-2-6-gif/`](./gpt-image-2-6-gif) | Make looping animated GIFs from a text prompt with GPT Image 2.6 Flare and Sunburst: size, 2 to 16 frames, frame speed and detail level per prompt, free on PixVerse Ultra | [How to Generate Animated GIFs with the GPT Image 2.6 API](https://useapi.net/docs/articles/gpt-image-2-6-gif-api?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | [`n8n/`](./n8n) | An n8n workflow: a Google Sheet queue (plus a form) that makes PixVerse V6, Seedance 2.5, Kling 4.0, Veo 3.1 and MiniMax H3 videos on your PixVerse accounts, writes each video id at once, and optionally saves the results to Google Drive | [PixVerse API](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 
+Swap the person or the product in a video you filmed, or restyle it with a prompt: [How to Swap a Person or Product in Your Own Video with AI](https://useapi.net/docs/articles/swap-person-or-product-in-video-api) runs the same clip through Google Flow, HappyWan, Kling and PixVerse, with the price of an 8-second edit and curl for each.
+
 ## Quick start
 
 You need [Node.js](https://nodejs.org) v21 or newer (no dependencies to install), a useapi.net [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), and a connected [PixVerse account](https://useapi.net/docs/start-here/setup-pixverse?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) covers every useapi.net API):
