@@ -12,7 +12,7 @@
         "prompt": "PixVerse V6 with integrated audio and multi-shot storytelling. A dramatic courtroom scene with multiple camera angles. For all parameters see https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4"
     },
     {
-        "model": "v5.6",
+        "model": "v6",
         "duration": 8,
         "quality": "1080p",
         "first_frame_path": "./first_frame.webp",
@@ -24,6 +24,13 @@
         "duration": 5,
         "quality": "720p",
         "aspect_ratio": "16:9",
-        "prompt": "Third-party models (seedance-2.0, kling-4.0, kling-o3, veo-3.1-fast, grok-imagine, happyhorse-1.0, …) are selectable via the model field. They reject native-only flags such as off_peak_mode, preview_mode, multi_shot and seed."
+        "prompt": "Third-party models (seedance-2.0, kling-4.0, kling-o3, veo-3.1-fast, grok-imagine, happywan, happyhorse-1.0, …) are selectable via the model field. They reject native-only flags such as off_peak_mode, preview_mode, multi_shot and seed."
+    },
+    {
+        "model": "happywan",
+        "duration": 5,
+        "quality": "720p",
+        "aspect_ratio": "16:9",
+        "prompt": "A red paper boat drifting across a calm blue lake at sunrise. HappyWan takes 2 to 45 seconds at 480p, 720p or 1080p and needs PixVerse Pro or higher."
     }
 ]
