@@ -1,8 +1,8 @@
 # n8n workflow for the PixVerse API
 
-## PixVerse video queue in Google Sheets: Seedance 2.5, PixVerse V6, Kling 4.0, Veo 3.1 and MiniMax H3 on your PixVerse accounts
+## PixVerse video queue in Google Sheets: Seedance 2.6 and 2.5, PixVerse V7 and V6, Kling 4.5 Preview and 4.0, Muse Video 2, Veo 3.1 and MiniMax H3 on your PixVerse accounts
 
-[`pixverse-sheet-batch.json`](./pixverse-sheet-batch.json) is a ready-to-import [n8n](https://n8n.io) workflow that turns a Google Sheet into a PixVerse video queue and keeps your PixVerse accounts busy. Each row is one video, from text or from an image, and the `model` column picks Seedance 2.5, Seedance 2.5 Flash, PixVerse V6, Kling 4.0, Veo 3.1 (Fast, Lite or Standard) or MiniMax H3 (or H3 Max) per row. It runs through the [useapi.net PixVerse API](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), a third-party API, not affiliated with PixVerse, on your own PixVerse plan and the PixVerse accounts you connect there. It is built from core n8n nodes, with no community nodes.
+[`pixverse-sheet-batch.json`](./pixverse-sheet-batch.json) is a ready-to-import [n8n](https://n8n.io) workflow that turns a Google Sheet into a PixVerse video queue and keeps your PixVerse accounts busy. Each row is one video, from text or from an image, and the `model` column picks Seedance 2.6, Seedance 2.5 (or 2.5 Flash), PixVerse V7 or V6, Kling 4.5 Preview or 4.0, Muse Video 2, Veo 3.1 (Fast, Lite or Standard) or MiniMax H3 (or H3 Max) per row. It runs through the [useapi.net PixVerse API](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), a third-party API, not affiliated with PixVerse, on your own PixVerse plan and the PixVerse accounts you connect there. It is built from core n8n nodes, with no community nodes.
 
 Also on n8n.io: [Queue and render PixVerse Seedance videos with Google Sheets and Drive](https://n8n.io/workflows/23614)
 
@@ -45,7 +45,7 @@ The video links in the sheet are PixVerse's own CDN links, and the workflow down
 
 ### Requirements
 
-You need a useapi.net subscription and one or more PixVerse accounts with enough PixVerse credits for the videos you queue (a `412` says when an account is short). Seedance 2.5, Kling 4.0, Veo 3.1 and MiniMax H3 are models PixVerse hosts, so they use the same PixVerse credits.
+You need a useapi.net subscription and one or more PixVerse accounts with enough PixVerse credits for the videos you queue (a `412` says when an account is short). Seedance 2.6 and 2.5, Kling 4.5 Preview and 4.0, Muse Video 2, Veo 3.1 and MiniMax H3 are models PixVerse hosts, so they use the same PixVerse credits.
 
 ### Customize
 

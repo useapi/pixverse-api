@@ -1,0 +1,17 @@
+[
+    {
+        "model": "midjourney-v8.2",
+        "aspect_ratio": "4:5",
+        "stylize": 250,
+        "variation": "strong",
+        "upscale": "midjourney-subtle",
+        "prompt": "Editorial portrait of an elderly fisherman at dawn, deeply weathered face, salt in his grey beard, navy wool sweater, soft window light from the left, harbor out of focus behind him, 85mm lens, natural skin texture, quiet dignity"
+    },
+    {
+        "model": "midjourney-v8.2",
+        "aspect_ratio": "16:9",
+        "variation": "subtle",
+        "upscale": "midjourney-creative",
+        "prompt": "A floating monastery on broken cliffs above a sea of clouds, rope bridges and prayer flags, a lone traveler with a lantern on the stairs, golden hour light breaking through mist, epic scale, painterly matte painting, intricate detail"
+    }
+]

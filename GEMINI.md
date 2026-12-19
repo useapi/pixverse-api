@@ -1,6 +1,6 @@
 # PixVerse via useapi.net
 
-This extension connects the hosted useapi.net PixVerse MCP server (`useapi-pixverse`, 38 tools). The tools make video from text, images, effect templates and keyframes, extend, lip-sync and upscale it, and generate images, music, music videos and speech, on the user's own PixVerse accounts.
+This extension connects the hosted useapi.net PixVerse MCP server (`useapi-pixverse`, 40 tools). The tools make video from text, images, effect templates and keyframes, extend, lip-sync and upscale it, and generate images, music, music videos and speech, on the user's own PixVerse accounts.
 
 - Endpoint: https://api.useapi.net/v2/pixverse/mcp (Streamable HTTP), authorized with the user's useapi.net API token in `USEAPI_TOKEN`.
 - Before the tools work, the user needs a useapi.net API token (https://useapi.net/docs/start-here/setup-useapi) and an account connected at https://useapi.net/docs/start-here/setup-pixverse.
