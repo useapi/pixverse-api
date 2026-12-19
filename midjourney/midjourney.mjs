@@ -53,6 +53,8 @@ const DEFAULT_PROMPTS_FILE = 'prompts.json';
 const DEFAULT_MODEL = 'midjourney-v8.2';
 const SLEEP_429 = 30 * 1000; // in milliseconds
 const SLEEP_POLL = 10 * 1000; // in milliseconds
+const MAX_WAIT = 20 * 60 * 1000; // stop waiting for one image after this long, in milliseconds
+const MAX_404 = 6; // checks in a row that may answer 404 before the image counts as gone
 
 const urlAccounts = 'https://api.useapi.net/v2/pixverse/accounts';
 const urlCreate = 'https://api.useapi.net/v2/pixverse/images/create';
@@ -89,7 +91,7 @@ async function fetchAccounts(apiToken) {
 }
 
 // POST a JSON body and return the image_ids to poll, or undefined when the call failed.
-// Retries on 429 (account busy). Stops the script on 412 (not enough credits).
+// Retries on 429 (account busy). Stops the script on 412 (not enough credits, or a plan without Midjourney).
 async function submit(apiToken, url, body, label) {
     while (true) {
         const response = await fetch(url, {
@@ -125,7 +127,7 @@ async function submit(apiToken, url, body, label) {
                 console.log(`🛑 Rejected request (validation)`, text);
                 return undefined;
             case 412:
-                console.log(`🛑 Insufficient credits`, text);
+                console.log(`🛑 Not enough credits, or the PixVerse plan does not allow this`, text);
                 process.exit(1);
             case 422:
                 console.log(`🛑 Moderated prompt`, text);
@@ -138,18 +140,23 @@ async function submit(apiToken, url, body, label) {
 }
 
 // Poll GET /images/{image_id} until image_status_final is true. Returns the finished record, or undefined.
+// The image is already paid for, so a busy answer (429), a server error (5xx) or a lost connection only means: ask again.
 async function poll(apiToken, imageId) {
-    while (true) {
+    const start = Date.now();
+    let notFound = 0;
+
+    while (Date.now() - start < MAX_WAIT) {
         const response = await fetch(`${urlImage}${imageId}`, {
             headers: {
                 'Accept': 'application/json',
                 'Authorization': `Bearer ${apiToken}`
             }
-        });
+        }).catch((error) => ({ status: 0, text: async () => error.message }));
 
-        // A 404 means the image is not there yet: keep waiting.
-        if (response.status == 404) {
-            console.log(`⌛ ${imageId} still processing, waiting…`);
+        // 404: PixVerse does not have the image. Ask a few more times, then stop.
+        notFound = response.status == 404 ? notFound + 1 : 0;
+        if (response.status == 0 || response.status == 429 || response.status >= 500 || (notFound > 0 && notFound < MAX_404)) {
+            console.log(`⌛ ${imageId} no answer yet (HTTP ${response.status}), asking again…`, await response.text());
             await sleep(SLEEP_POLL);
             continue;
         }
@@ -180,6 +187,9 @@ async function poll(apiToken, imageId) {
 
         return job;
     }
+
+    console.error(`🛑 ${imageId} is still not ready after ${MAX_WAIT / 60000} minutes. Read it later with GET ${urlImage}${imageId}`);
+    return undefined;
 }
 
 // Save the finished image next to the script, for example midjourney_1_vary-strong.jpg
@@ -309,8 +319,14 @@ async function execute(apiToken, email, promptFile) {
         process.exit(1);
     }
 
-    for (let i = 0; i < prompts.length; i++)
-        await run(apiToken, email, prompts[i], i + 1);
+    // A prompt that breaks, for example on a lost connection, does not stop the ones after it.
+    for (let i = 0; i < prompts.length; i++) {
+        try {
+            await run(apiToken, email, prompts[i], i + 1);
+        } catch (error) {
+            console.error(`⛔ Prompt #${i + 1} stopped:`, error.message);
+        }
+    }
 }
 
 function diffInMinutesAndSeconds(date1, date2) {

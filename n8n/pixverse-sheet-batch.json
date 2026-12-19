@@ -25,13 +25,25 @@
                     "option": "seedance-2.5"
                   },
                   {
+                    "option": "seedance-2.6"
+                  },
+                  {
+                    "option": "v7"
+                  },
+                  {
                     "option": "v6"
                   },
                   {
                     "option": "seedance-2.5-flash"
                   },
                   {
+                    "option": "kling-4.5-preview"
+                  },
+                  {
                     "option": "kling-4.0"
+                  },
+                  {
+                    "option": "muse-video-2"
                   },
                   {
                     "option": "veo-3.1-fast"
@@ -84,7 +96,7 @@
               "fieldType": "number",
               "requiredField": true,
               "defaultValue": 6,
-              "placeholder": "Seedance 2.5: 4 to 30. Veo 3.1: 4, 6 or 8"
+              "placeholder": "Seedance 2.6 and 2.5: 4 to 30. Veo 3.1: 4, 6 or 8"
             },
             {
               "fieldLabel": "Aspect ratio (text-to-video)",
