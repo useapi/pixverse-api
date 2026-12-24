@@ -1,7 +1,7 @@
 {
   "name": "pixverse-api",
   "version": "1.0.0",
-  "description": "Runnable Node.js examples for the PixVerse API by useapi.net, on your PixVerse subscription: native PixVerse V7, V6 and C1 video (sound, multi-shot, effect templates) plus the models PixVerse hosts (Seedance 2.6, 2.6 Flash, 2.5 and 2.0, Kling 4.5 Preview, 4.0, O3 and 3.0, Muse Video 2, Veo 3.1, MiniMax H3, Grok Imagine, HappyHorse 1.0) and images (Midjourney V8.2 and Niji V7 among them), plus music videos from a song (PixVerse's One-Click MV).",
+  "description": "Runnable Node.js examples for the PixVerse API by useapi.net, on your PixVerse subscription: native PixVerse V7, V7 Flash, V6 and C1 video (sound, multi-shot, effect templates) plus the models PixVerse hosts (Seedance 2.6, 2.6 Flash, 2.5 and 2.0, Kling 4.5 Preview, 4.0, O3 and 3.0, Muse Video 2, Veo 3.1, MiniMax H3, Grok Imagine, HappyHorse 1.0) and images (Midjourney V8.2 and Niji V7 among them), plus music videos from a song (PixVerse's One-Click MV).",
   "author": "useapi.net",
   "license": "MIT",
   "type": "module",
