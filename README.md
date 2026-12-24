@@ -127,7 +127,7 @@ Through useapi.net, yes, and it runs on your PixVerse subscription, from video a
 
 ### How much does the PixVerse API cost?
 
-Through useapi.net, PixVerse V6 at 1080p with sound costs $0.08 a second on Premium at $60 a month, $0.064 billed yearly and $0.04 in Off-Peak mode, against $0.102 on PixVerse's own [developer API](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0), which lists no Off-Peak price (as of December 2026). Off-Peak is free on Ultra. The [price table](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#pricing) shows each model on each subscription.
+Through useapi.net, PixVerse V6 at 1080p with sound costs $0.08 a second on Premium at $60 a month, $0.064 billed yearly and $0.04 in Off-Peak mode, against $0.102 on PixVerse's own [developer API](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0), which lists no Off-Peak price (as of December 2026). Off-Peak is free on Ultra. The [price table](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#pricing) shows each model on each subscription. The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#calculator) works out the cost of your own request.
 
 ### Do I need a PixVerse API key?
 
