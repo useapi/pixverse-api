@@ -8,8 +8,6 @@ Also on n8n.io: [Queue and render PixVerse Seedance videos with Google Sheets an
 
 You need a useapi.net subscription ($15 a month) and your PixVerse plan [connected at useapi.net](https://useapi.net/docs/start-here/setup-pixverse?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api).
 
-![The workflow](./pixverse-sheet-batch-00-canvas.png)
-
 1. The sheet has one row per video: `prompt`, an optional `image_url` (image-to-video), and `model`, `quality`, `duration` and `aspect_ratio` (empty cells take the defaults in **Settings**). Copy the columns from [`pixverse-queue-sheet.csv`](./pixverse-queue-sheet.csv) into a tab named `PixVerse queue`.
 2. The form is optional. Paste many prompts at once, one per line. Add `|` and an image link after a prompt to animate that image. Each line becomes a `new` row.
 3. Every 3 minutes, the workflow reads your accounts, their free job slots and the sheet (free calls), checks each `new` row against the [model's limits](https://useapi.net/docs/api-pixverse-v2/model-capabilities?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), and starts it. A row without `email` goes to one of your PixVerse accounts that has a free job slot: the API picks it. A row with `email` runs on that account. At most `maxStartsPerTick` jobs start per tick (default 10), and never more than your accounts have free slots.

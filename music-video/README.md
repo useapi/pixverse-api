@@ -40,7 +40,7 @@ Library songs, characters and style images: [`GET /music-video/library`](https:/
 
 ## Price
 
-PixVerse bills every second of the song: 10 credits a second at 720p and 15 at 1080p in `performance` and `expressive`, 20 and 40 in `storytelling`. A minute of song at 720p costs $2.40 on Premium and $3.00 on Pro, against $4.00 on PixVerse's own developer API, which has no `expressive` or `storytelling` mode (as of November 2026). The first music video on every PixVerse account is free, at any length and in 1080p, even on a free Basic plan. The quote shows it as `0 credits (free music video)`.
+PixVerse bills every second of the song: 10 credits a second at 720p and 15 at 1080p in `performance` and `expressive`, 20 and 40 in `storytelling`. A minute of song at 720p costs $2.40 on Premium and $3.00 on Pro, against $4.00 on PixVerse's own developer API, which lists no `storytelling` price (as of December 2026). The first music video on every PixVerse account is free, at any length and in 1080p, even on a free Basic plan. The quote shows it as `0 credits (free music video)`.
 
 ## Examples
 

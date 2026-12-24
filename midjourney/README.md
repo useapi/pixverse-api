@@ -42,7 +42,7 @@ Every field is documented on [POST /images/create](https://useapi.net/docs/api-p
 
 ## Credits
 
-One image costs 30 PixVerse credits, a variation 44, a subtle upscale 44 and a creative upscale 59. [Prices](https://useapi.net/prices#services=pixverse&tab=image) shows every plan, and the [article](https://useapi.net/docs/articles/midjourney-api?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#what-it-costs) turns the credits into dollars.
+One image costs 30 PixVerse credits, a variation 44, a subtle upscale 44 and a creative upscale 59. [Prices](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#services=pixverse&tab=image) shows every plan, and the [article](https://useapi.net/docs/articles/midjourney-api?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api#what-it-costs) turns the credits into dollars.
 
 The old Midjourney API of useapi.net, which worked through your own Discord account, ended on June 24, 2026. This one replaces it. useapi.net is a third-party API, not affiliated with Midjourney or PixVerse.
 
