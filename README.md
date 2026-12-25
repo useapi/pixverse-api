@@ -2,7 +2,7 @@
 
 Runnable Node.js examples for the [PixVerse API](https://useapi.net/docs/api-pixverse-v2?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) by [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), a third-party REST API for [PixVerse](https://pixverse.ai) by AIsphere. It uses your [PixVerse subscription](https://app.pixverse.ai/subscribe): Free (Basic), Standard $10, Pro $30, Premium $60, Ultra $199 or Team Ultra $199 a seat a month (as of December 2026).
 
-The API makes PixVerse V7, V6 and C1 video and runs the models PixVerse hosts, such as Seedance 2.6, Kling 4.5 Preview, Muse Video 2 and Veo 3.1. It also makes images, among them Midjourney V8.2 and Nano Banana 3, music, speech and lip-synced music videos. The [table below](#models-and-features) has every model and feature. PixVerse's own developer API bills its own API credits, which are kept apart from PixVerse subscriptions.
+The API makes PixVerse V7, V6 and C1 video and runs the models PixVerse hosts, such as Seedance 2.6, Kling 4.5 Preview, Muse Video 2 and Veo 3.1. It also makes images, among them Muse Image 2, Midjourney V8.2 and Nano Banana 3, music, speech and lip-synced music videos. The [table below](#models-and-features) has every model and feature. PixVerse's own developer API bills its own API credits, which are kept apart from PixVerse subscriptions.
 
 [![A dancer with an afro, black sunglasses and a white shirt in a colorful retro set, with a lyric caption: a frame of an AI music video made with the useapi.net PixVerse API](https://media.useapi.net/pixverse/2026-11-10-music-video-article/pixverse-music-video-cant-stop-this-1080p-poster.jpg)](https://www.youtube.com/watch?v=VDKYSzk3JQI)
 
@@ -10,11 +10,15 @@ The API makes PixVerse V7, V6 and C1 video and runs the models PixVerse hosts, s
 
 ## New in December 2026
 
+- December 24: [Muse Image 2](https://useapi.net/blog/261224p?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) by Meta, on Standard and higher plans. It makes 2K pictures with words you can read, for 4 credits each. That is $0.02 a picture on Pro (as of December 2026)
 - December 24: [PixVerse V7 Flash and V7 Draft](https://useapi.net/blog/261224?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), on Standard and higher plans. V7 Flash makes videos with sound from 4 credits a second, V7 from 8. V7 Draft shows you a 480p draft, and [videos/create-final](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-final?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) renders the one you like at 720p or 1080p
 - December 23: [Kling 4.5 Preview Draft](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), a 480p draft of 3 to 45 seconds. [videos/create-final](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-final?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) renders the one you like in 1080p
 - December 22: [Seedance 2.6 Flash](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-create-v4?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), videos of 4 to 30 seconds with sound at a quarter of the price of Seedance 2.6 or less
 - December 19: [images in 8K](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) with Kling Image 4.0, and [more than 1,300 newer effect templates](https://useapi.net/blog/261219?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api)
-- December 18: [12 new models](https://useapi.net/blog/261218?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), among them Seedance 2.6, Muse Video 2, Midjourney V8.2, MiniMax Music 3.0 and Eleven v4
+
+[![Wide website banner made with Muse Image 2: a night market on the Moon with lantern-lit stalls, the headline MOON NIGHT MARKET, a button that says Book a table, and the Earth in a dark sky](https://media.useapi.net/blog/2026-12-24-pixverse-muse-image-2/pixverse-muse-image-2-website-banner.jpg)](https://useapi.net/blog/261224p?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api)
+
+*Made with Muse Image 2 from a poster and a prompt, in about 20 seconds. [See all seven pictures with their prompts](https://useapi.net/blog/261224p?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api).*
 
 ## Models and features
 
@@ -34,6 +38,7 @@ The API makes PixVerse V7, V6 and C1 video and runs the models PixVerse hosts, s
 | Edit a video by prompt | Replace a person or change the scene with PixVerse V7 and up to 10 reference images, or with Seedance and Muse Video 2. PixVerse V5.5 edits from a prompt alone | [videos/modify](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-modify?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | Motion control, lip-sync, extend | Move a character like the person in a video (PixVerse V5.6), sync lips to a sound file or a text (PixVerse V5), make a video longer | [motion-control](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-motion-control?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), [lipsync](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-lipsync?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api), [extend](https://useapi.net/docs/api-pixverse-v2/post-pixverse-videos-extend-v4?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | Effect templates | Send a picture, pick a template, no prompt needed | [effects list](https://useapi.net/docs/api-pixverse-v2/get-pixverse-videos-effects?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
+| [Muse Image 2](https://useapi.net/blog/261224p?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) | Meta's image model. 2K pictures with readable text, in 12 shapes from 21:9 to 1:2. Takes up to 10 reference images at no extra cost | [images/create](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | Midjourney V8.2 and Niji V7 | Midjourney images, with vary and upscale | [images/create](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | Nano Banana 3, Kling Image 4.0 | Images up to 8K (`4320p`) | [images/create](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
 | GPT Image 2.6 Flare and Sunburst | Images up to 4K, animated GIFs | [images/create](https://useapi.net/docs/api-pixverse-v2/post-pixverse-images-create?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api) |
@@ -150,6 +155,7 @@ More answers: [PixVerse API questions](https://useapi.net/docs/api-pixverse-v2?u
 
 ## Tutorials and videos
 
+- [PixVerse: Muse Image 2, 2K Pictures with Readable Text for 4 Credits](https://useapi.net/blog/261224p?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api): one poster becomes a noodle cup, a tote bag, a menu board, a banner and a Spanish version, with every prompt
 - [PixVerse V7 Flash and V7 Draft: Cheaper Videos, and a Draft Before the Final](https://useapi.net/blog/261224?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api): six samples with their prompts, credits and times
 - [PixVerse V7: One-Minute Videos with Characters, Voices and Dialogue](https://useapi.net/blog/261214?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api): a one-minute spy comedy made in one request, first and last frame, and a reference video
 - [8K images and new effect templates](https://useapi.net/blog/261219?utm_source=github.com&utm_medium=referral&utm_campaign=pixverse-api): one picture in nine hairstyles, and a fox in 8K, with the prompts
